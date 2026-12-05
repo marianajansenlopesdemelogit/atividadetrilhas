@@ -58,7 +58,7 @@ h2 {
     font-weight: 700;
 }
 
-// campos
+/* campos */
 .campo {
     margin-bottom: 20px;
 }
@@ -93,7 +93,7 @@ select:focus {
     border-color: var(--laranja);
 }
 
-//campo com erro a classe é colocada pelo script js
+/*campo com erro a classe é colocada pelo script js*/
 input.invalido {
     border: 1px solid var(--erro);
 }
@@ -105,12 +105,12 @@ input.invalido {
     color: var(--erro);
 }
 
-// some quando não tem mensagem 
+/* some quando não tem mensagem*/
 .erro:empty {
     display: none;
 }
 
-// termos  
+/* termos*/
 .termos {
     display: flex;
     align-items: flex-start;
@@ -139,7 +139,7 @@ input.invalido {
     text-decoration: none;
 }
 
-// botões 
+/* botões*/
 .botoes {
     display: flex;
     justify-content: flex-end;
@@ -201,7 +201,7 @@ input.invalido {
     height: auto;
 }
 
-// telas pequenas
+/*telas pequenas*/
 @media (max-width: 800px) {
     .lado-imagem {
         display: none;
