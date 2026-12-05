@@ -1,0 +1,213 @@
+:root {
+    --laranja: #F3541C;
+    --vermelho: #E43A12;
+    --azul: #2135A6;
+    --texto-primario: #292524;
+    --texto-secundario: #57534E;
+    --borda: #D6D3D1;
+    --erro: #DC2626;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--texto-primario);
+    background-color: #ffffff;
+}
+
+.pagina {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.lado-formulario {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 64px 40px;
+    background-color: #ffffff;
+}
+
+.conteudo {
+    width: 100%;
+    max-width: 520px;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.subtitulo {
+    margin: 0 0 40px;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--texto-secundario);
+}
+
+h2 {
+    margin: 0 0 20px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+// campos
+.campo {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: var(--texto-secundario);
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--texto-primario);
+    background-color: #ffffff;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    outline: none;
+}
+
+input[type="text"]::placeholder {
+    color: #8F8881;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: var(--laranja);
+}
+
+//campo com erro a classe é colocada pelo script js
+input.invalido {
+    border: 1px solid var(--erro);
+}
+
+.erro {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--erro);
+}
+
+// some quando não tem mensagem 
+.erro:empty {
+    display: none;
+}
+
+// termos  
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 36px 0 48px;
+}
+
+.termos input {
+    width: 18px;
+    height: 18px;
+    margin: 3px 0 0;
+    flex-shrink: 0;
+    accent-color: var(--vermelho);
+}
+
+.termos label {
+    margin: 0;
+    font-size: 15px;
+    line-height: 150%;
+    color: var(--texto-secundario);
+}
+
+.termos a {
+    font-weight: 500;
+    color: var(--vermelho);
+    text-decoration: none;
+}
+
+// botões 
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.botao {
+    height: 44px;
+    padding: 0 24px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.botao-cancelar {
+    color: var(--vermelho);
+    background-color: #ffffff;
+    border: 1px solid var(--vermelho);
+}
+
+.botao-enviar {
+    color: #ffffff;
+    background-color: var(--vermelho);
+    border: 1px solid var(--vermelho);
+}
+
+.botao-cancelar:hover {
+    background-color: #FEE7D6;
+}
+
+.botao-enviar:hover {
+    background-color: var(--laranja);
+    border-color: var(--laranja);
+}
+
+
+.lado-imagem {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    padding: 40px;
+    background-color: var(--azul);
+}
+
+.ilustracao {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.logo {
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+}
+
+// telas pequenas
+@media (max-width: 800px) {
+    .lado-imagem {
+        display: none;
+    }
+
+    .lado-formulario {
+        padding: 32px 20px;
+    }
+}
